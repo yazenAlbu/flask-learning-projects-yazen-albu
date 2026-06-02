@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error - Yazen Albu</title>
+    <style>
+    :root {
+        --bg: #f5f7fb;
+        --card: #ffffff;
+        --ink: #1f2937;
+        --muted: #6b7280;
+        --brand: #2563eb;
+        --brand-dark: #1e40af;
+        --ok: #16a34a;
+        --warn: #dc2626;
+        --line: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, #e0f2fe 0%, #f8fafc 45%, #eef2ff 100%);
+        color: var(--ink);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 32px;
+    }
+    .card {
+        width: min(900px, 100%);
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        box-shadow: 0 24px 70px rgba(15, 23, 42, 0.12);
+        padding: 34px;
+    }
+    .eyebrow {
+        color: var(--brand);
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 14px; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; }
+    h2 { margin-top: 24px; color: var(--brand-dark); }
+    p { color: var(--muted); line-height: 1.7; }
+    a { color: var(--brand); font-weight: 700; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 20px; }
+    .box { border: 1px solid var(--line); border-radius: 16px; padding: 18px; background: #f8fafc; }
+    .pill { display: inline-block; padding: 6px 10px; border-radius: 999px; background: #dbeafe; color: #1e40af; font-size: 0.85rem; font-weight: 700; margin: 4px 6px 4px 0; }
+    ul { padding-left: 22px; line-height: 1.8; }
+    li { margin: 5px 0; }
+    form { margin-top: 18px; display: grid; gap: 14px; }
+    label { font-weight: 700; display: block; margin-bottom: 6px; }
+    input { width: 100%; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 12px; font-size: 1rem; }
+    button, input[type="submit"] { cursor: pointer; border: 0; background: var(--brand); color: white; font-weight: 700; border-radius: 12px; padding: 12px 18px; }
+    button:hover, input[type="submit"]:hover { background: var(--brand-dark); }
+    .success { color: var(--ok); font-weight: 700; }
+    .error { color: var(--warn); font-weight: 700; }
+    code { background: #eef2ff; padding: 3px 7px; border-radius: 7px; }
+    footer { margin-top: 26px; border-top: 1px solid var(--line); padding-top: 14px; color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+
+    <main class="card">
+        <div class="eyebrow">Redirect Result</div>
+        <h1>Either you encountered an error or you are not authorized.</h1>
+        <p>This page is used to demonstrate how Flask redirects a request from one route to another.</p>
+        <p><a href="/">Back home</a></p>
+        <footer>Created by {{ developer }}</footer>
+    </main>
+
+</body>
+</html>
